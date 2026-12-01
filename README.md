@@ -3,6 +3,7 @@
 Rebuild of two pages from [cultreboat.com](https://www.cultreboat.com/) (About and Contact) for the Web Developer Assignment.
 
 **Live site:** 
+https://cultreboat-theta.vercel.app/
 
 ## Tech stack
 
