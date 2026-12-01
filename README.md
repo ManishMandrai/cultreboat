@@ -2,7 +2,7 @@
 
 Rebuild of two pages from [cultreboat.com](https://www.cultreboat.com/) (About and Contact) for the Web Developer Assignment.
 
-**Live site:** https://YOUR-PROJECT.vercel.app
+**Live site:** 
 
 ## Tech stack
 
@@ -55,5 +55,6 @@ Push to GitHub, then import the repo in Vercel. No extra settings are needed. Ad
 
 ## Links
 
-- Live site: https://YOUR-PROJECT.vercel.app
-- GitHub: https://github.com/YOUR-USERNAME/YOUR-REPO
+- Live site: https://cultreboat-theta.vercel.app/
+- GitHub: https://github.com/ManishMandrai/cultreboat/
+- Portfolio : https://devmanishhh.vercel.app/
