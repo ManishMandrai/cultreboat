@@ -115,22 +115,7 @@ export default function About() {
 
       <Testimonials />
 
-      <section className="section bg-mist">
-        <div className="wrap">
-          <h2 className={h2}>See the work</h2>
-          <ul className="mt-6 grid gap-5 md:grid-cols-3">
-            {work.map(([t, href, d]) => (
-              <li key={t}>
-                <a href={href} className="group block h-full rounded-lg border-[1.5px] border-line bg-white p-6 hover:border-navy">
-                  <h3 className="font-display text-2xl font-semibold">{t}</h3>
-                  <p className="mt-2">{d}</p>
-                  <span className="mt-4 inline-block font-semibold text-navy group-hover:underline">View {t} projects</span>
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
+  
 
       <section className="section bg-buoy">
         <div className="wrap">
